@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 RoadSentinel X
 ### *Smarter than maps. Safer than navigation.*
 
@@ -177,3 +178,6 @@ cd frontend && npm run build
 ---
 
 *Built for TENSOR '26 Hackathon · ZYNTAX Team · PS56*
+=======
+# TR-141-Zyntax
+>>>>>>> faf1005925c101b289b7e68c989ee2f71a49527b
